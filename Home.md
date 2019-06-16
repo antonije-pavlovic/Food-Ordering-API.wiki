@@ -13,7 +13,7 @@ Nakon pokretanja migracija, pokrenuti konzulnu aplikaciju FakeData(Applications/
 ### Autorizacija preko swagger-a
 Kada se dobije token nakon logovanja, nije dovoljno samo njega nalepiti u Authorize, vec prvo napisati rec Bearer
 Primer:
- Bearer jdnfsisdbfldshbafkbdfhbsadfuibdsakljvbsdakjbndoasufhaiuhbfjsdfdfsfggsafdycasidyubncksmdjhuigbevne
+ Bearer jdnfsisdbfldshbafkbdfhbsadfuibdsakljvbsdakjbndoasufhaiuhbfjsdfdfsfgg
 
 ### Parametri za Mail
 Unesite svoje parametre u API/appsettings.json
