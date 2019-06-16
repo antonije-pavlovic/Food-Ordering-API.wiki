@@ -22,4 +22,4 @@ Unesite svoje parametre u API/appsettings.json
 Prilikom updetovanja obrisati sve parametre koji se ne updete-uju i poslati samo one koje zelite da promenite.
 
 
-![](https://coolperablr.tumblr.com/image/185632911627)
+![Dijagram baze](https://coolperablr.tumblr.com/image/185632911627)
