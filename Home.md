@@ -19,6 +19,14 @@ Primer:
 ### Parametri za Mail
 Unesite svoje parametre u API/appsettings.json
 
+### Parametri za logovanje
+1.Admin
+email: admin@admin.com
+password : admin
+2.User
+email: korisnik@korisnik.com
+password : korisnik
+
 ### Update
 Prilikom updetovanja obrisati sve parametre koji se ne updete-uju i poslati samo one koje zelite da promenite.
 
