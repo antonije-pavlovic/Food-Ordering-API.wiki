@@ -21,5 +21,4 @@ Unesite svoje parametre u API/appsettings.json
 ### Update
 Prilikom updetovanja obrisati sve parametre koji se ne updete-uju i poslati samo one koje zelite da promenite.
 
-
-[Dijagram baze](https://imgur.com/TRT7DSd)
+[Dijagram baze](https://imgur.com/TRT7DSd) - kliknite na link
