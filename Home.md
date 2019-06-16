@@ -23,6 +23,7 @@ Unesite svoje parametre u API/appsettings.json
 1.Admin
 email: admin@admin.com
 password : admin
+
 2.User
 email: korisnik@korisnik.com
 password : korisnik
